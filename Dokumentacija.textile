@@ -1,0 +1,36 @@
+*Prva nedelja* (uradjeno):
+-projekat je radjen u c++ 
+-za sada projekat sadrzi 3 klase (ukljucujuci njihove header fajlove i main fajl)
+-Klasa _kocka_ sluzi da se samo iscrtava obejkat kocke od koje su izgradjeni(za sada) svi slozeniji objekti
+-Klasa _cube_ takodje predstavlja kocku ali koja sadrzi centar rotacije i funckcije kojima se vrse transformacije kocke
+-Klasa _player_ u sebi sadrzi 6 polja tipa _cube_ koja predstavljaju glavu, telo, ruke(2) i noge(2) i funkcije za iscrtavanje igraca u celini i neke pomocne funkcije
+
+*Prikaz igraca* 
+!https://github.com/MATF-RG19/RG86-minecraft-boxing/blob/master/Pictures/igrac.png(Igrac)!
+
+-Obzirom da je svaki deo igraca predstavljen objektom tipa _cube_ moguce je rotirati svaki deo tela zasebno
+
+-Za sada igraca je moguce pomerati pomocu tastature pritiskom na:
+*w* - gore
+*s* - dole
+*a* - levo
+*d* - desno
+
+*Pokret igraca*
+!https://github.com/MATF-RG19/RG86-minecraft-boxing/blob/master/Pictures/pokret.png(Pokret)! 
+
+
+-Takodje moguce je vrsiti udarac levom i desnom rukom pomocu tastature pritiskom na:
+*g* - udarac leve ruke
+*h* - udarac desne ruke
+
+*Udarac igraca*
+!https://github.com/MATF-RG19/RG86-minecraft-boxing/blob/master/Pictures/udarac.png(Udarac)!
+
+-Obzirom da su pokreti i udarci stavljeni u dva odvojena tajmera, moguce je istovremeno vrsiti udarac i kretati se.
+-Posto su udarci i leve i desne ruke stavljeni u isti tajmer moguci su mali nedostaci prilikom pomeranja ruke(seckanje). Ovo mogu da resim uvodjenjem odvojenih tajmera za obe ruke ali se u tom slucaju program usporava zbog simultanog izvodjenja vise radnji. Za sada mi je bitnija brzina programa, a mozda cu nekad u toku projekta to izmeniti. VEC POSTOJI TAJ DEO KODA KOJI ODVAJA UDARCE RUKE ALI JE ON ZAKOMENTARISAN
+
+
+
+*Druga nedelja* (planirano):
+-iscrtavanje ringa, i pozicioniranje na sceni
