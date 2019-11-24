@@ -1,0 +1,11 @@
+*Druga nedelja* (odradjeno):
+-Napravljen ring(pozadina na kojoj ce se odigravati mec)
+-ring sastavljen od podloge, 4 stuba i konopaca
+-za sada samo obojeno
+
+-Ring
+!https://github.com/MATF-RG19/RG86-minecraft-boxing/blob/master/Pictures/ring.png(Ring)!
+
+*Treca nedelja* (planirano):
+-Postavljanje i podesavanje osvetljenja
+-Dodavanje funkcija u klasu igrac koje ce vracati koordinate svakog od delova tela igraca
