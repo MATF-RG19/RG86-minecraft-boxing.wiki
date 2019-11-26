@@ -1,0 +1,21 @@
+*Treca nedelja* (uradjeno):
+-Postavljeno osvetljenje za igricu
+-Svetlo je postavljno kao "_globalno_" za sve objekte (smestena inicijalizacija u main)
+-Svaki objekat ima svoje koeficijente za materijale tako da odbija svetlost one boje od koje je napravljen
+-Materijali (njihovi koeficijenti) nekih opstih objekata(ring, stubovi, konopci) nalazi se u _main_ klasi
+-Materijali (njihovi koeficijenti) za delove igraca inicijalizovani su u klasi cube u kojoj se iscrtavaju objekti jer je tu poznata obaja objekta koji se iscrtava
+
+*Izgled igrice sa postavljenim osvetljenjem*
+!https://github.com/MATF-RG19/RG86-minecraft-boxing/blob/master/Pictures/osvetljenje.png(Osvetljenje)!
+
+*DODATNO (NEPLANIRANO) ZA OVU NEDELJU*:
+-Izbacena je klasa _kocka_ a sve njene funkcionalnosti prebacene su u klasu _cube_ kako bi se skratio i uprostio kod
+
+-Uradjene su kolizije sa konopcima ringa
+-Igrac sada ne moze da napusti granice ringa jer se pri svakom pritisku tastera za pomeranje proveravaju trenutne koordinate igraca i odlucuje se da li je moguce izvrsiti kretanje u zeljenom pravcu
+
+-Iskomentarisan je ceo kod radi lakseg snalazenja
+
+*Cetvrta nedelja* (planirano):
+-ubacivanje novog igraca (instanciranje novog objekta klase _player_)
+-dodavanje funkcionalnosti drugom igracu u vidu pokreta(potencijalno ne svih)
