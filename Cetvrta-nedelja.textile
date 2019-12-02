@@ -1,0 +1,19 @@
+*Cetvrta nedelja* (uradjeno):
+-Ubacen je drugi igrac (instanciran novi objekat klase _player_)
+-Drugi igrac je postavljen na sceni(transliran u odnosu na mesto na koje ga konstruktor postavlja)
+
+-Dodati su pokreti drugog igraca i to:
+*-pomeranje na strelice tastature*
+*-udarci leve i desne ruke na brojeve 6 i 4*
+
+-Trenutni izgled igrice:
+!https://github.com/MATF-RG19/RG86-minecraft-boxing/blob/master/Pictures/drugi_igrac.png(Drugi igrac)!
+
+-Uradjeno van plana:
+-postavljene ravni za tribine na koje treba nalepiti teksture publike
+-postavljena ravan za pod ispod ringa, koji ce biti konstantno obojen u crno
+
+*Peta nedelja* (planirano):
+-konstantno usmeravanje jednog igraca ka drugom kako bi u svakom trenutku mogli da se bore i kako ne bi doslo do situacije da su igraci okrenuti ledjima
+-(opciono) ukoliko budem uspesno uradio usmeravanje pokusacu da nalepim teksture na ravni
+-vec sam pokusao da uradim usmeravanje ali postoji bag koji moram da otklonim, pa cu tada okaciti kod(_taj deo koda trenutno se nalazi zakomentarisan u main-u_)
