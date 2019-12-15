@@ -1,0 +1,11 @@
+*Peta nedelja* (uradjeno):
+-zavrseno usmeravanje igraca jednog ka drugom kako ne bi mogli da se okrecu ledjima jedan drugom
+-dodata pozadina u vidu teksture(reflektori)
+
+-Trenutni izgled igrice:
+!https://github.com/MATF-RG19/RG86-minecraft-boxing/blob/master/Pictures/pozadina.png(Slika sa teksturom)!
+
+*Sesta nedelja* (planirano):
+-izracunavanje vektora oko kojeg treba rotirati ruke i noge kako bi se uskladilo sve sa rotacijama igraca ubacenim prethodne nedelje
+-izracunavanje i postavljane tacaka rotacije za ruke jer se usled rotacije centri rotacija ne azuriraju na zeljeni nacin
+-_Opciono_ : postavljanje "status bar-ova" za snage igraca sa nalepljenim teksturama
