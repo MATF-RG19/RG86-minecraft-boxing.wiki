@@ -1,0 +1,11 @@
+*Sesta nedelja* (uradjeno):
+-Odredjeni vektori oko kojih se rotiraju ruke tako da sada udarci igraca ne idu vise od ramena ka ramenu drugog igraca vec ka centru tela drugog igraca.
+-Otklonjen bag sa centrima rotacija.
+-"_status bar-ovi_" za snagu igraca nisu uradjeni, ali bice tokom ove nedelje, pa ih ukljucujem u sledeci commit(svakako sam naglasio prethodne nedelje da cu to uraditi ako stignem ove. Pokusao sam ali nisam bio zadovoljan izgledom, tako da smisljam novu ideju).
+
+*Izgled igrice se nije promenio u odnosu na prethodni commit vec je samo izmenjena _fizika_ igrice (zbog toga nema slika u ovom izvestaju).*
+
+*Sedma nedelja* (planirano):
+-Kolizije igraca(tacnije da igraci ne mogu da pridju jedan drugom blize od neke udaljenosti).
+-Dodavanje polja za snagu u klasi _player_ kojima ce se voditi racuna o snazi igraca.
+-Dodavanje status-bara koji ciji ce "_intenzitet_" zavisiti od snage igraca(planiram da bude neki oblik prekriven clipping ravni u zavisnosti od intenziteta snage igraca).
