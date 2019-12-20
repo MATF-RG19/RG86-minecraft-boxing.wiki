@@ -1,0 +1,16 @@
+*Sedma nedelja* (uradjeno):
+-Zavrseni su status bar-ovi koji predstavljaju snagu igraca
+-Dodato polje za snagu igraca
+
+*Dodatno uradjeno van plana za ovu nedelju*:
+-dodata detekcija udarca
+-udarci su razlicitih intenziteta u zavisnosti od blizine sa koje udaramo protivnika
+-na detekciju udarca smanjuje se snaga igraca i odgovarajuci status bar reaguje smanjenjem snage tog igraca
+-dodato da se udarac ne registruje kad protivnik drzi gard(mada neki udarac moze i da zaluta ;) )
+
+-Trenutni izgled igrice:
+!https://github.com/MATF-RG19/RG86-minecraft-boxing/blob/master/Pictures/Snaga.png(status-bar)!
+
+*Osma nedelja*(planirano):
+-igraci se odbijaju kad ih drugi igrac udari
+-zavrsetak igrice
