@@ -1,0 +1,11 @@
+*Osma nedelja* (kraj projekta):
+-popravljen mali bag sa smanjivanjem snage
+!https://github.com/MATF-RG19/RG86-minecraft-boxing/blob/master/Pictures/smanjenje_snage.png(bag)!
+
+-na potpuni gubitak snage igrac koji je izgubio biva "lansiran" iz ringa
+-pobednik ostaje da skakuce
+
+-igrica se zavrsava ispisom game over
+!https://github.com/MATF-RG19/RG86-minecraft-boxing/blob/master/Pictures/kraj.png(kraj)!
+
+-uredjen READEME
